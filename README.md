@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**j-kizner/j-kizner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Joshua Kizner
 
-Here are some ideas to get you started:
+### Computer Systems Technician | Cloud Infrastructure, Cybersecurity & Systems Administration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Seneca Polytechnic Graduate
+
+---
+
+## Profile Under Construction
+
+I'm currently working on documenting my technical projects
+and building out my GitHub portfolio.
+
+My work and interests primarily focus on cloud infrastructure,
+cybersecurity, systems administration, and networking.
+
+Project repositories and documentation will be available soon.
+
+---
+
+</div>
