@@ -25,7 +25,7 @@ Seneca Polytechnic | Toronto, Ontario
 
 ## About Me
 
-I'm Joshua, a recent graduate of Seneca Polytechnic's
+I'm Joshua Kizner, a recent graduate of Seneca Polytechnic's
 Computer Systems Technician (CSN) program.
 
 My main interests are **cloud architecture, infrastructure
